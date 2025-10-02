@@ -62,10 +62,11 @@ Assessment will be 100% by coursework completed during the course. Exercises wil
 |Release Date  | Due Date            | Topic | Weighting |
 |--------------|---------------------|-----------------------------------|----|
 |2025-10-07 16:30 Tue| 2025-10-10 16:30 Fri| Python & Pandas| 40% |
-|2022-10-16 Tue| 2022-10-17 16:30 Fri| Writing a Python module| 60% |
+|2022-10-14 Tue| 2022-10-17 16:30 Fri| Writing a Python module| 60% |
 
 Your final module mark will be the weighted average of the two exercises, using the formula:
 
 $$ M_{\textrm{final}} = 0.4  M_{\textrm{exercise 1}} + 0.6  M_{\textrm{exercise 2}} $$
 
 where $ M_{\textrm{exercise 1}}$ is the mark for the first exercise and $ M_{\textrm{exercise 2}} $ is the mark for the second exercise.
+
