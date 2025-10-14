@@ -3,4 +3,5 @@
 import codecs
 import sys
 
-print(codecs.encode(sys.argv[1], 'rot13'))
+
+print(codecs.encode(sys.argv[1], 'hello'))
